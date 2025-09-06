@@ -1,0 +1,199 @@
+.bg{
+    background-image: url(./Rectangle\ 2\ \(5\).png) !important;
+    width: 1875px;
+    height: 794px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+
+header{
+    height: 169px;
+    background-color: #000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+a{
+    box-shadow:  4px 7.4px 4px rgba(255, 255, 255, 1);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 24px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 100px;
+}
+
+
+h1{
+width: 602px;
+height: 75px;
+font-weight: 700;
+font-size: 64px;
+margin: auto;
+background: #FFFFFF;
+box-shadow: 16px 18px 28px rgba(255, 255, 255, 0.25);
+border-radius: 30px;
+text-align: center;
+
+}
+
+
+
+.card1{
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+height: 400px;
+display: flex;
+justify-content: space-evenly;
+align-items: end;
+position: relative;
+top: 100px;
+}
+
+.card1 div{
+    width: 237px;
+    height: 209px;
+    background-color: rgba(247, 1, 1, 1);
+font-weight: 700;
+font-size: 34px;
+text-align: center;
+color: #FFFFFF;
+align-items: center;
+display: flex;
+justify-content: center;
+text-shadow: 4px 7.4px 7.4px #FFFFFF;
+}
+
+.nn{
+    height: 209px !important;
+    width: 411px !important;
+    border-radius: 100px;
+}
+
+
+.card2{
+display: flex;
+justify-content: space-around;
+align-items: center;
+
+display: flex;
+justify-content: space-around;
+align-items: end;
+}
+
+.card2 div{
+    width: 237px;
+    height: 209px;
+    background-color: #32FB00;
+font-weight: 700;
+text-align: center;
+justify-content: center;
+font-size: 34px;
+align-items: end;
+display: flex;
+color: #FF0606;
+box-shadow: 22px 27.8px 22px #FFF9F940;
+}
+
+section{
+    background-color: #000;
+  
+    
+}
+
+
+
+
+.po{
+    font-weight: 700;
+font-size: 40px;
+text-align: center;
+color: #FFFFFF;
+text-shadow:  4px 7.4px 4px #FFFFFF;
+text-align: center;
+
+}
+
+.io{
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+text-align: center;
+color: #fff;
+width: 265px;
+height: 96px;
+margin: auto;
+margin-top: 60px;
+}
+
+.boxd{
+width: 368px;
+height: 332px;
+background-color: #7B2525;
+}
+
+
+.lo{
+      font-weight: 700;
+font-size: 40px;
+text-align: center;
+color: #FFFFFF;
+text-shadow:  4px 7.4px 4px #FFFFFF;
+
+}
+
+.box{
+    width: 368px;
+height: 332px;
+background-color: #7B2525;
+}
+
+.container{
+    display: flex;
+    gap: 100px;
+    margin-top: 100px;
+    margin-left: 250px;
+}
+
+.plot{
+    align-items: center !important;
+    justify-content: center !important;
+    display: flex !important;
+    gap: 50px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+
+.box1{
+    width: 368px;
+height: 332px;
+background-color: #7B2525;
+}
+
+
+
+.plt{
+    align-items: center !important;
+    justify-content: center !important;
+    display: flex !important;
+    gap: 50px;
+    margin: auto;
+    text-align: center;
+}
+
+footer{
+    height: 169px;
+    background-color: #000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
